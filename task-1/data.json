@@ -1,0 +1,4103 @@
+[
+  {
+    "id": 1,
+    "name": "Sven Kowalski",
+    "role": "Senior Software Engineer",
+    "code": "EJ.B1.D1.G2",
+    "avatar": "avatars/001.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-09-19",
+        "points": 24
+      },
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-05-16",
+        "points": 256
+      },
+      {
+        "prefix": "REG",
+        "title": "Knowledge Share",
+        "category": "Education",
+        "date": "2024-12-06",
+        "points": 256
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Saskia Stoyanov",
+    "role": "QA Engineer",
+    "code": "LP.A2.DQA2.G2",
+    "avatar": "avatars/002.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2025-05-11",
+        "points": 256
+      },
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-02-21",
+        "points": 8
+      },
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Aisha Eriksen",
+        "category": "Education",
+        "date": "2025-02-01",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Saskia Kovac",
+    "role": "Staff Software Engineer",
+    "code": "NA.A2.D2.G3",
+    "avatar": "avatars/003.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-11-04",
+        "points": 64
+      },
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-02-18",
+        "points": 256
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Zara Bianchi",
+    "role": "Marketing Manager",
+    "code": "ZK.U1.D3",
+    "avatar": "avatars/004.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-10-01",
+        "points": 32
+      },
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-04-08",
+        "points": 256
+      },
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2024-09-13",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Hideo Ortega",
+    "role": "Senior Software Engineer",
+    "code": "EJ.U2.D3.G1",
+    "avatar": "avatars/005.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2025-07-12",
+        "points": 256
+      },
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-03-22",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2024-02-25",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Mira Tashkentov",
+    "role": "Director",
+    "code": "NA.A1.D1.RepPartn",
+    "avatar": "avatars/006.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-09-21",
+        "points": 256
+      },
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-08-11",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Nadir DePaul",
+    "role": "Group Manager",
+    "code": "OQ.B1.D1",
+    "avatar": "avatars/007.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-08-03",
+        "points": 256
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Hideo Ito",
+    "role": "QA Engineer",
+    "code": "RX.A1",
+    "avatar": "avatars/008.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-12-19",
+        "points": 128
+      },
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-11-01",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Yara Rasmussen",
+    "role": "Senior Software Engineer",
+    "code": "ZK.A2.DQA1.T3",
+    "avatar": "avatars/009.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2024-10-29",
+        "points": 128
+      },
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2024-08-17",
+        "points": 16
+      },
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2024-03-03",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Ines Tashkentov",
+    "role": "Software Engineer",
+    "code": "MV.U2.DQA1",
+    "avatar": "avatars/010.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2025-06-11",
+        "points": 64
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Autumn Semester",
+        "category": "Education",
+        "date": "2025-03-28",
+        "points": 128
+      },
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-01-14",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Yelena Magnusson",
+    "role": "Lead Software Engineer",
+    "code": "MV.U1.DQA2.SEO",
+    "avatar": "avatars/011.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2025-10-02",
+        "points": 64
+      },
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2024-02-10",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Kenji Stoyanov",
+    "role": "Senior Software Engineer",
+    "code": "MV.U1.Growth.G3",
+    "avatar": "avatars/012.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-12-09",
+        "points": 128
+      },
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-07-27",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2024-12-27",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Henrik Petrov",
+    "role": "Group Manager",
+    "code": "RX.B1.D1.G2",
+    "avatar": "avatars/013.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2025-11-19",
+        "points": 128
+      },
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Yelena Magnusson",
+        "category": "Education",
+        "date": "2025-09-20",
+        "points": 8
+      },
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-06-14",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Marcelo Chowdhury",
+    "role": "DevOps Engineer",
+    "code": "LP.B1",
+    "avatar": "avatars/014.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-12-10",
+        "points": 128
+      },
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-08-06",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Ines Eriksen",
+    "role": "Senior Software Engineer",
+    "code": "OQ.U2.D3.T2",
+    "avatar": "avatars/015.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-05-15",
+        "points": 128
+      },
+      {
+        "prefix": "UNI",
+        "title": "Capstone Project Mentor",
+        "category": "University Partnership",
+        "date": "2024-03-12",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Ines Rahimov",
+    "role": "Software Engineer",
+    "code": "ZK.A2.DQA2.SEO",
+    "avatar": "avatars/016.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2024-05-14",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Joaquin Ekberg",
+    "role": "Site Reliability Engineer",
+    "code": "NA.A2.D2.G2",
+    "avatar": "avatars/017.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Pairing Best Practices",
+        "category": "Education",
+        "date": "2025-02-04",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Nikolai Voronov",
+    "role": "Designer",
+    "code": "RX.U2",
+    "avatar": "avatars/018.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2025-06-24",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Naledi Ortega",
+    "role": "Lead Software Engineer",
+    "code": "EJ.A2",
+    "avatar": "avatars/019.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2024-06-20",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Anders Ortega",
+    "role": "Site Reliability Engineer",
+    "code": "LP.B2.Growth.RepPartn",
+    "avatar": "avatars/020.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-06-18",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Zara Stoyanov",
+    "role": "Staff Software Engineer",
+    "code": "LP.U1.D1.T1",
+    "avatar": "avatars/021.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2024-08-31",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Aaliyah Jensen",
+    "role": "Software Engineer",
+    "code": "ZK.A1.DQA2.G1",
+    "avatar": "avatars/022.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-11-14",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Dmitri Whitcomb",
+    "role": "Senior Software Engineer",
+    "code": "LP.B1.D2.G1",
+    "avatar": "avatars/023.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Backend Track",
+        "category": "Education",
+        "date": "2024-02-27",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Marcelo Tashkentov",
+    "role": "Delivery Manager",
+    "code": "QH.A1.D2.T1",
+    "avatar": "avatars/024.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-05-13",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Nadir Xenakis",
+    "role": "Senior Software Engineer",
+    "code": "LP.A1.D3",
+    "avatar": "avatars/025.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2024-11-05",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Naledi Rahimov",
+    "role": "QA Engineer",
+    "code": "OQ.B2.DQA2.T3",
+    "avatar": "avatars/026.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2024-04-26",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Ezekiel Ghosh",
+    "role": "Lead Software Engineer",
+    "code": "EJ.U1.MainOps",
+    "avatar": "avatars/027.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-03-26",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Ravi Novak",
+    "role": "Lead Software Engineer",
+    "code": "NA.B1.DQA2.RepPartn",
+    "avatar": "avatars/028.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Pairing Best Practices",
+        "category": "Education",
+        "date": "2025-08-01",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Nikolai Hernandez",
+    "role": "Group Manager",
+    "code": "NA.B1.MainOps.G2",
+    "avatar": "avatars/029.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-10-13",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Aisha Novak",
+    "role": "Senior Software Engineer",
+    "code": "EJ.A1.DQA2.T2",
+    "avatar": "avatars/030.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-04-13",
+        "points": 128
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Ravi Jensen",
+    "role": "Marketing Manager",
+    "code": "NA.A2.D2",
+    "avatar": "avatars/031.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-11-29",
+        "points": 24
+      },
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-09-07",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Soraya Kowalski",
+    "role": "QA Engineer",
+    "code": "LP.A1.D1.SEO",
+    "avatar": "avatars/032.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-07-18",
+        "points": 16
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Spring Semester",
+        "category": "Education",
+        "date": "2025-03-23",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Mira Hernandez",
+    "role": "Software Engineer",
+    "code": "LP.U1.DQA1.T1",
+    "avatar": "avatars/033.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2025-05-12",
+        "points": 96
+      },
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-03-19",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Mira Kovac",
+    "role": "Site Reliability Engineer",
+    "code": "ZK.B1.D2",
+    "avatar": "avatars/034.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2024-05-18",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Mei Adeyemi",
+    "role": "QA Engineer",
+    "code": "OQ.A2.DQA1.T2",
+    "avatar": "avatars/035.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Knowledge Share",
+        "category": "Education",
+        "date": "2024-10-02",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Anders Iversen",
+    "role": "Senior QA Engineer",
+    "code": "QH.A1.D3.G2",
+    "avatar": "avatars/036.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Autumn Semester",
+        "category": "Education",
+        "date": "2025-09-02",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Indra Park",
+    "role": "Senior QA Engineer",
+    "code": "RX.A1.DQA2.T1",
+    "avatar": "avatars/037.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-03-02",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Lena Magnusson",
+    "role": "Senior Software Engineer",
+    "code": "OQ.B2.DQA1.T3",
+    "avatar": "avatars/038.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-11-04",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Mira Ekberg",
+    "role": "DevOps Engineer",
+    "code": "LP.B2.D3.T1",
+    "avatar": "avatars/039.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-06-27",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Tariq DePaul",
+    "role": "Lead Software Engineer",
+    "code": "ZK.B2.MainOps.G1",
+    "avatar": "avatars/040.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-07-12",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Marcelo Halvorsen",
+    "role": "Delivery Manager",
+    "code": "RX.B2.Growth.T2",
+    "avatar": "avatars/041.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2025-10-15",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Hiroshi Petrov",
+    "role": "Senior Software Engineer",
+    "code": "NA.B1.D2.G2",
+    "avatar": "avatars/042.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2024-01-21",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Nadir Pereira",
+    "role": "Data Engineer",
+    "code": "LP.B2.D3.SEO",
+    "avatar": "avatars/043.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Knowledge Share",
+        "category": "Education",
+        "date": "2024-01-19",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Lena Yamada",
+    "role": "Staff Software Engineer",
+    "code": "RX.B1",
+    "avatar": "avatars/044.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2024-03-21",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Yelena Ito",
+    "role": "Senior Software Engineer",
+    "code": "QH.U1.Growth.RepPartn",
+    "avatar": "avatars/045.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2025-12-06",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Tomasz Ortega",
+    "role": "Senior Software Engineer",
+    "code": "EJ.U2.D1",
+    "avatar": "avatars/046.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-09-01",
+        "points": 96
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Yara Olsen",
+    "role": "Lead Software Engineer",
+    "code": "EJ.B2.DQA1.T1",
+    "avatar": "avatars/047.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2024-11-05",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2024-08-23",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Vasiliki Stoyanov",
+    "role": "Senior Software Engineer",
+    "code": "NA.U2.Growth.T3",
+    "avatar": "avatars/048.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-12-20",
+        "points": 8
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2025-09-23",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Anders Quintero",
+    "role": "Site Reliability Engineer",
+    "code": "OQ.U1",
+    "avatar": "avatars/049.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-11-08",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2025-05-31",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Vasiliki Ortega",
+    "role": "Lead Software Engineer",
+    "code": "LP.A1.D2.SEO",
+    "avatar": "avatars/050.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-12-14",
+        "points": 8
+      },
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2024-08-22",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Yuki Tanaka",
+    "role": "Senior QA Engineer",
+    "code": "OQ.A2.D1.G3",
+    "avatar": "avatars/051.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-08-30",
+        "points": 8
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-08-04",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Ravil Kowalski",
+    "role": "Marketing Manager",
+    "code": "LP.U1.D3.T2",
+    "avatar": "avatars/052.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-09-07",
+        "points": 64
+      },
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2024-03-26",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Nikolai Larsen",
+    "role": "Designer",
+    "code": "QH.U2.DQA1",
+    "avatar": "avatars/053.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-09-04",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2024-03-02",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Ezekiel Eriksen",
+    "role": "Designer",
+    "code": "RX.U2.DQA1.SEO",
+    "avatar": "avatars/054.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-08-28",
+        "points": 8
+      },
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-02-23",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Ezekiel Suzuki",
+    "role": "Software Engineer",
+    "code": "MV.U1.D2",
+    "avatar": "avatars/055.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2025-11-27",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-04-29",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Sven Ekberg",
+    "role": "Software Engineer",
+    "code": "OQ.A2.DQA2.T1",
+    "avatar": "avatars/056.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-09-29",
+        "points": 64
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2024-10-13",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Nadir Rasmussen",
+    "role": "Junior Software Engineer",
+    "code": "OQ.A1.D2.T2",
+    "avatar": "avatars/057.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-12-24",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Anders Jensen",
+    "role": "Marketing Manager",
+    "code": "EJ.U2.DQA2",
+    "avatar": "avatars/058.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2025-11-23",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Ines Kapur",
+    "role": "Software Engineer",
+    "code": "NA.B1.D1.T1",
+    "avatar": "avatars/059.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-10-20",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Kostas Zhao",
+    "role": "Marketing Manager",
+    "code": "QH.U1.MainOps.T1",
+    "avatar": "avatars/060.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2025-07-14",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Dmitri Marchetti",
+    "role": "Site Reliability Engineer",
+    "code": "OQ.U2.DQA2.T3",
+    "avatar": "avatars/061.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-01-29",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Marcin Andersson",
+    "role": "Lead Software Engineer",
+    "code": "OQ.A1",
+    "avatar": "avatars/062.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-05-14",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Henrik Ng",
+    "role": "Software Engineer",
+    "code": "RX.B2.DQA2.T1",
+    "avatar": "avatars/063.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Spring Semester",
+        "category": "Education",
+        "date": "2024-08-16",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Otto Iversen",
+    "role": "Software Engineer",
+    "code": "ZK.B1.D1.T1",
+    "avatar": "avatars/064.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-04-26",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Aisha Eriksen",
+    "role": "Lead Software Engineer",
+    "code": "NA.B2.DQA1.T2",
+    "avatar": "avatars/065.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2025-01-25",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Joaquin Hernandez",
+    "role": "Site Reliability Engineer",
+    "code": "MV.B1.DQA2.G3",
+    "avatar": "avatars/066.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2024-09-29",
+        "points": 64
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Ilias Rasmussen",
+    "role": "Software Engineer",
+    "code": "NA.B1.D3.RepPartn",
+    "avatar": "avatars/067.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2024-03-02",
+        "points": 16
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Backend Track",
+        "category": "Education",
+        "date": "2024-01-02",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Amara Halvorsen",
+    "role": "Group Manager",
+    "code": "EJ.U2.D1.G3",
+    "avatar": "avatars/068.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2025-05-11",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2024-08-10",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Hiroshi Almasi",
+    "role": "Group Manager",
+    "code": "LP.A2.D3.G2",
+    "avatar": "avatars/069.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-11-21",
+        "points": 32
+      },
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2024-04-29",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Anouk Olsen",
+    "role": "Software Engineer",
+    "code": "EJ.U1",
+    "avatar": "avatars/070.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2024-11-29",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2024-07-19",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Yuki Lefebvre",
+    "role": "Junior Software Engineer",
+    "code": "ZK.B1.DQA2.G2",
+    "avatar": "avatars/071.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2025-04-01",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-03-15",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Nadir Whitcomb",
+    "role": "QA Engineer",
+    "code": "LP.B2.DQA2.T2",
+    "avatar": "avatars/072.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-12-04",
+        "points": 16
+      },
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2025-04-19",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Priya Kapur",
+    "role": "ML Engineer",
+    "code": "RX.U1.DQA2.T3",
+    "avatar": "avatars/073.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-12-26",
+        "points": 32
+      },
+      {
+        "prefix": "REG",
+        "title": "Pairing Best Practices",
+        "category": "Education",
+        "date": "2025-12-14",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Selin Okafor",
+    "role": "Software Engineer",
+    "code": "QH.U1",
+    "avatar": "avatars/074.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-03-24",
+        "points": 16
+      },
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-02-19",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Olufemi Achterberg",
+    "role": "Senior Software Engineer",
+    "code": "QH.A1.Growth.G2",
+    "avatar": "avatars/075.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-06-09",
+        "points": 32
+      },
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-03-22",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Bjorn Pereira",
+    "role": "Staff Software Engineer",
+    "code": "OQ.B1.D2.G1",
+    "avatar": "avatars/076.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-08-01",
+        "points": 8
+      },
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2024-09-26",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Lukas Magnusson",
+    "role": "ML Engineer",
+    "code": "RX.A1.Growth.T3",
+    "avatar": "avatars/077.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-11-22",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2024-01-29",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Otto Stoyanov",
+    "role": "Junior Software Engineer",
+    "code": "QH.B2.MainOps.G1",
+    "avatar": "avatars/078.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-05-06",
+        "points": 8
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Autumn Semester",
+        "category": "Education",
+        "date": "2024-02-15",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Marcelo Iversen",
+    "role": "DevOps Engineer",
+    "code": "OQ.U1",
+    "avatar": "avatars/079.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-05-16",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2024-11-21",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Roxana Achterberg",
+    "role": "Senior QA Engineer",
+    "code": "EJ.B2.D1.RepPartn",
+    "avatar": "avatars/080.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2024-09-15",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2024-08-21",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Theo Ortega",
+    "role": "Delivery Manager",
+    "code": "RX.B2.D2",
+    "avatar": "avatars/081.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Knowledge Share",
+        "category": "Education",
+        "date": "2025-10-23",
+        "points": 8
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-07-29",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Nikolai Bianchi",
+    "role": "ML Engineer",
+    "code": "NA.B1.DQA1.SEO",
+    "avatar": "avatars/082.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-08-26",
+        "points": 32
+      },
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Autumn Semester",
+        "category": "Education",
+        "date": "2024-01-01",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Zara Rahimov",
+    "role": "Software Engineer",
+    "code": "OQ.A2.DQA1.T1",
+    "avatar": "avatars/083.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-05-24",
+        "points": 32
+      },
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Kostas Zhao",
+        "category": "Education",
+        "date": "2024-03-12",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Yuki Pereira",
+    "role": "Software Engineer",
+    "code": "LP.B1.Growth",
+    "avatar": "avatars/084.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2024-07-27",
+        "points": 8
+      },
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2024-06-23",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Ines Holm",
+    "role": "Software Engineer",
+    "code": "RX.B1.DQA2",
+    "avatar": "avatars/085.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2024-10-07",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2024-01-31",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Priya Ortega",
+    "role": "Delivery Manager",
+    "code": "LP.B1",
+    "avatar": "avatars/086.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2024-05-06",
+        "points": 32
+      },
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2024-02-03",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Joaquin Chowdhury",
+    "role": "Senior Software Engineer",
+    "code": "EJ.U1.MainOps",
+    "avatar": "avatars/087.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-11-08",
+        "points": 4
+      },
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2024-12-20",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Marcelo Ito",
+    "role": "QA Engineer",
+    "code": "EJ.U2.D2.SEO",
+    "avatar": "avatars/088.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-10-18",
+        "points": 32
+      },
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Tomasz Ortega",
+        "category": "Education",
+        "date": "2024-12-29",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Anders Wakim",
+    "role": "Lead QA Engineer",
+    "code": "NA.B2.DQA1.G3",
+    "avatar": "avatars/089.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-04-26",
+        "points": 4
+      },
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2024-06-05",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Mira Whitcomb",
+    "role": "Marketing Manager",
+    "code": "EJ.U1.D2.T1",
+    "avatar": "avatars/090.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-03-02",
+        "points": 32
+      },
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-01-02",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Ravil Iversen",
+    "role": "Senior Software Engineer",
+    "code": "QH.U1.D2.RepPartn",
+    "avatar": "avatars/091.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Spring Semester",
+        "category": "Education",
+        "date": "2025-03-17",
+        "points": 4
+      },
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-08-02",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Beatriz Eriksen",
+    "role": "Site Reliability Engineer",
+    "code": "RX.U1.D3.G3",
+    "avatar": "avatars/092.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-12-21",
+        "points": 4
+      },
+      {
+        "prefix": "REG",
+        "title": "Onboarding Workshop",
+        "category": "Education",
+        "date": "2025-07-29",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Tariq Bianchi",
+    "role": "QA Engineer",
+    "code": "OQ.B1.DQA2",
+    "avatar": "avatars/093.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-11-27",
+        "points": 4
+      },
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2025-02-23",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Emiliya Suzuki",
+    "role": "Senior QA Engineer",
+    "code": "OQ.U2.D1",
+    "avatar": "avatars/094.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-07-31",
+        "points": 4
+      },
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2024-10-17",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Yelena Park",
+    "role": "Junior Software Engineer",
+    "code": "RX.A1.MainOps.T1",
+    "avatar": "avatars/095.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-10-02",
+        "points": 32
+      },
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-08-19",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Ines Hernandez",
+    "role": "Director",
+    "code": "NA.U1.Growth.T1",
+    "avatar": "avatars/096.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2025-08-27",
+        "points": 32
+      },
+      {
+        "prefix": "UNI",
+        "title": "Capstone Project Mentor",
+        "category": "University Partnership",
+        "date": "2025-08-24",
+        "points": 4
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Ezekiel Sato",
+    "role": "QA Engineer",
+    "code": "MV.A1.MainOps.T2",
+    "avatar": "avatars/097.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-12-20",
+        "points": 4
+      },
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-07-25",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Marcelo Almasi",
+    "role": "Staff Software Engineer",
+    "code": "QH.U1",
+    "avatar": "avatars/098.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-12-28",
+        "points": 4
+      },
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-10-17",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 99,
+    "name": "Hiroshi DePaul",
+    "role": "Project Manager",
+    "code": "RX.A2.D2.G3",
+    "avatar": "avatars/099.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Spring Semester",
+        "category": "Education",
+        "date": "2024-04-22",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Mira Achterberg",
+    "role": "Software Engineer",
+    "code": "MV.A2.DQA2.G1",
+    "avatar": "avatars/100.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-08-24",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Indra Tanaka",
+    "role": "Lead Software Engineer",
+    "code": "LP.U1.DQA2.RepPartn",
+    "avatar": "avatars/101.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-12-07",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Mira Eriksen",
+    "role": "Staff Software Engineer",
+    "code": "OQ.U2.DQA1",
+    "avatar": "avatars/102.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-06-09",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Roxana Tashkentov",
+    "role": "Marketing Manager",
+    "code": "OQ.A1.DQA1.T2",
+    "avatar": "avatars/103.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2024-08-05",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "name": "Hiroshi Suzuki",
+    "role": "Site Reliability Engineer",
+    "code": "ZK.U1.DQA2.SEO",
+    "avatar": "avatars/104.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-11-15",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Ezekiel Lefebvre",
+    "role": "Designer",
+    "code": "ZK.A2.DQA1",
+    "avatar": "avatars/105.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Knowledge Share",
+        "category": "Education",
+        "date": "2025-12-27",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Tariq Andersson",
+    "role": "ML Engineer",
+    "code": "RX.B2.Growth.T1",
+    "avatar": "avatars/106.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2024-05-05",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Otto Zhao",
+    "role": "DevOps Engineer",
+    "code": "QH.U1.D2.G1",
+    "avatar": "avatars/107.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2025-10-02",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Linnea Okafor",
+    "role": "Senior QA Engineer",
+    "code": "MV.B1.DQA2.T1",
+    "avatar": "avatars/108.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2024-03-22",
+        "points": 32
+      }
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Selin Lefebvre",
+    "role": "Senior QA Engineer",
+    "code": "ZK.U1.D3.SEO",
+    "avatar": "avatars/109.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2025-10-15",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Hideo Iversen",
+    "role": "ML Engineer",
+    "code": "OQ.A1.DQA2",
+    "avatar": "avatars/110.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Pairing Best Practices",
+        "category": "Education",
+        "date": "2025-09-17",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Olufemi Eriksen",
+    "role": "DevOps Engineer",
+    "code": "EJ.A1.D1.SEO",
+    "avatar": "avatars/111.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2025-11-03",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Hiroshi Ulrich",
+    "role": "Project Manager",
+    "code": "QH.A1.DQA2.RepPartn",
+    "avatar": "avatars/112.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2024-04-17",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Selin Pereira",
+    "role": "Group Manager",
+    "code": "LP.A1.D1.RepPartn",
+    "avatar": "avatars/113.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-08-02",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Kostas Ghosh",
+    "role": "Software Engineer",
+    "code": "NA.B1.Growth.G2",
+    "avatar": "avatars/114.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-01-19",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Ophelia Lindberg",
+    "role": "Software Engineer",
+    "code": "ZK.A2.D3.T2",
+    "avatar": "avatars/115.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2025-02-19",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Hideo Sato",
+    "role": "Lead Software Engineer",
+    "code": "LP.B1.DQA1.G1",
+    "avatar": "avatars/116.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-09-17",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Dmitri Bianchi",
+    "role": "Senior QA Engineer",
+    "code": "EJ.B2",
+    "avatar": "avatars/117.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-04-03",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Lukas Ekberg",
+    "role": "DevOps Engineer",
+    "code": "EJ.U2.D3.RepPartn",
+    "avatar": "avatars/118.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Onboarding Workshop",
+        "category": "Education",
+        "date": "2024-07-31",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 119,
+    "name": "Tariq Wakim",
+    "role": "Senior Software Engineer",
+    "code": "MV.U1.D3",
+    "avatar": "avatars/119.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2025-07-14",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Cyrus Xenakis",
+    "role": "Site Reliability Engineer",
+    "code": "LP.A1.DQA2.T1",
+    "avatar": "avatars/120.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-02-14",
+        "points": 24
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Yelena Xenakis",
+    "role": "Lead Software Engineer",
+    "code": "LP.A1.DQA1",
+    "avatar": "avatars/121.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-05-30",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Priya Yamada",
+    "role": "Marketing Manager",
+    "code": "OQ.B1.D2.RepPartn",
+    "avatar": "avatars/122.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-12-30",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Kenji Sato",
+    "role": "Delivery Manager",
+    "code": "NA.B1.DQA1.T1",
+    "avatar": "avatars/123.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Capstone Project Mentor",
+        "category": "University Partnership",
+        "date": "2025-03-01",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Bjorn Jensen",
+    "role": "Lead Software Engineer",
+    "code": "OQ.A1.D3.G3",
+    "avatar": "avatars/124.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Backend Track",
+        "category": "Education",
+        "date": "2025-07-12",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Theo Almasi",
+    "role": "Lead QA Engineer",
+    "code": "ZK.A1.Growth",
+    "avatar": "avatars/125.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2025-12-16",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Naledi Ekberg",
+    "role": "Lead QA Engineer",
+    "code": "OQ.U1.MainOps",
+    "avatar": "avatars/126.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-02-11",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Esme Quintero",
+    "role": "Data Engineer",
+    "code": "QH.A2.MainOps.G3",
+    "avatar": "avatars/127.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-08-20",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Soraya Okafor",
+    "role": "Software Engineer",
+    "code": "EJ.B1.DQA2.G1",
+    "avatar": "avatars/128.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-03-02",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Marcin Volkov",
+    "role": "Senior Software Engineer",
+    "code": "RX.A1.DQA2.T1",
+    "avatar": "avatars/129.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-05-13",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Ravi Pereira",
+    "role": "Junior Software Engineer",
+    "code": "NA.U1.MainOps.G2",
+    "avatar": "avatars/130.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Ophelia Adeyemi",
+        "category": "Education",
+        "date": "2024-08-13",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Ophelia Andersson",
+    "role": "Director",
+    "code": "MV.B1.Growth.T1",
+    "avatar": "avatars/131.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Industry Talk at Westbrook College",
+        "category": "University Partnership",
+        "date": "2025-01-19",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Cyrus Halvorsen",
+    "role": "Lead Software Engineer",
+    "code": "RX.U1.Growth.T2",
+    "avatar": "avatars/132.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-09-18",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Lena Tashkentov",
+    "role": "Junior Software Engineer",
+    "code": "RX.A2.D1.G3",
+    "avatar": "avatars/133.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-11-25",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Tariq Okafor",
+    "role": "Software Engineer",
+    "code": "OQ.A2",
+    "avatar": "avatars/134.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2025-08-05",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Ines Olsen",
+    "role": "Data Engineer",
+    "code": "NA.A1.DQA2",
+    "avatar": "avatars/135.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2024-07-18",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Tariq Adeyemi",
+    "role": "Junior Software Engineer",
+    "code": "RX.A2.D1.T1",
+    "avatar": "avatars/136.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-06-23",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Joaquin Stoyanov",
+    "role": "Data Engineer",
+    "code": "LP.U1.D1.T3",
+    "avatar": "avatars/137.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2024-07-12",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Saskia Magnusson",
+    "role": "ML Engineer",
+    "code": "RX.B2",
+    "avatar": "avatars/138.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-06-09",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Ezekiel Chowdhury",
+    "role": "Designer",
+    "code": "NA.A1.DQA2.G3",
+    "avatar": "avatars/139.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-10-01",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Roxana Novak",
+    "role": "Software Engineer",
+    "code": "MV.U2.D3",
+    "avatar": "avatars/140.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2024-12-09",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "name": "Sven Lefebvre",
+    "role": "Site Reliability Engineer",
+    "code": "NA.B2.D3.SEO",
+    "avatar": "avatars/141.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2025-08-27",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Ravi Ito",
+    "role": "Principal Software Engineer",
+    "code": "NA.U1.D3.T3",
+    "avatar": "avatars/142.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-11-04",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Linnea Ng",
+    "role": "Data Engineer",
+    "code": "QH.B2.D3.G3",
+    "avatar": "avatars/143.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Backend Track",
+        "category": "Education",
+        "date": "2025-10-06",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Joaquin Wakim",
+    "role": "Senior Software Engineer",
+    "code": "NA.U2.D2.T1",
+    "avatar": "avatars/144.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-06-09",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Ravi Andersson",
+    "role": "Group Manager",
+    "code": "RX.B2.D1.G3",
+    "avatar": "avatars/145.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2024-09-26",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Ophelia Halvorsen",
+    "role": "Junior Software Engineer",
+    "code": "EJ.A1.D2.G2",
+    "avatar": "avatars/146.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-03-02",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Yelena Vasquez",
+    "role": "Software Engineer",
+    "code": "NA.A2.D3.G2",
+    "avatar": "avatars/147.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2025-04-10",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Dmitri Jensen",
+    "role": "Marketing Manager",
+    "code": "LP.A1.DQA2.T3",
+    "avatar": "avatars/148.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2024-01-25",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Ezekiel Vasquez",
+    "role": "ML Engineer",
+    "code": "NA.A1.D3.G3",
+    "avatar": "avatars/149.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Onboarding Workshop",
+        "category": "Education",
+        "date": "2025-09-28",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Ravil Ng",
+    "role": "Senior Software Engineer",
+    "code": "QH.B1.D2.G1",
+    "avatar": "avatars/150.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-03-27",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Cyrus Chowdhury",
+    "role": "Project Manager",
+    "code": "EJ.B1.D3.G1",
+    "avatar": "avatars/151.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-05-11",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Otto Halvorsen",
+    "role": "Senior QA Engineer",
+    "code": "OQ.B2.D1.G3",
+    "avatar": "avatars/152.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-11-07",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Ophelia Whitcomb",
+    "role": "Senior Software Engineer",
+    "code": "ZK.B2.Growth.T1",
+    "avatar": "avatars/153.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-06-14",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Cyrus Wakim",
+    "role": "Senior QA Engineer",
+    "code": "MV.B2.DQA2.T3",
+    "avatar": "avatars/154.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2024-10-28",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Yara Ekberg",
+    "role": "Delivery Manager",
+    "code": "MV.A1.DQA1.SEO",
+    "avatar": "avatars/155.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Ravi Andersson",
+        "category": "Education",
+        "date": "2025-09-07",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Ravil Adeyemi",
+    "role": "Senior QA Engineer",
+    "code": "ZK.A1.Growth",
+    "avatar": "avatars/156.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Internal Lab Mentor",
+        "category": "Education",
+        "date": "2024-05-23",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Vasiliki Zhao",
+    "role": "Senior Software Engineer",
+    "code": "QH.U2.D2.T3",
+    "avatar": "avatars/157.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Autumn Semester",
+        "category": "Education",
+        "date": "2024-02-12",
+        "points": 16
+      }
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Mei Tashkentov",
+    "role": "Senior QA Engineer",
+    "code": "ZK.B2.MainOps",
+    "avatar": "avatars/158.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Knowledge Share",
+        "category": "Education",
+        "date": "2024-06-24",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Indra Holm",
+    "role": "Staff Software Engineer",
+    "code": "RX.B1.DQA2",
+    "avatar": "avatars/159.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2024-03-18",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Mei Olsen",
+    "role": "DevOps Engineer",
+    "code": "QH.A1.D2.G1",
+    "avatar": "avatars/160.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2024-01-07",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Kostas Halvorsen",
+    "role": "Senior Software Engineer",
+    "code": "RX.A1.DQA2.G1",
+    "avatar": "avatars/161.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-02-03",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Hideo Halvorsen",
+    "role": "Group Manager",
+    "code": "LP.B2",
+    "avatar": "avatars/162.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-12-08",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Dmitri Okafor",
+    "role": "Senior QA Engineer",
+    "code": "ZK.U2",
+    "avatar": "avatars/163.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-04-29",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Lukas Tashkentov",
+    "role": "ML Engineer",
+    "code": "NA.B2.DQA2",
+    "avatar": "avatars/164.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2024-07-21",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Ravil Lefebvre",
+    "role": "Delivery Manager",
+    "code": "EJ.B2.DQA2",
+    "avatar": "avatars/165.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-11-06",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Lukas Quintero",
+    "role": "Project Manager",
+    "code": "OQ.A1.D2.SEO",
+    "avatar": "avatars/166.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2024-11-24",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Soraya Ghosh",
+    "role": "Project Manager",
+    "code": "RX.A1.DQA2.RepPartn",
+    "avatar": "avatars/167.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2025-08-19",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Aisha Lindberg",
+    "role": "Staff Software Engineer",
+    "code": "EJ.U2.D3.T2",
+    "avatar": "avatars/168.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2025-10-18",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Kenji Bianchi",
+    "role": "Data Engineer",
+    "code": "LP.B2.Growth.G3",
+    "avatar": "avatars/169.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-10-07",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Lena Stoyanov",
+    "role": "Senior Software Engineer",
+    "code": "RX.B2",
+    "avatar": "avatars/170.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Algorithms",
+        "category": "Education",
+        "date": "2025-12-19",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Yuki Whitcomb",
+    "role": "Site Reliability Engineer",
+    "code": "ZK.A1.D3.G2",
+    "avatar": "avatars/171.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Pairing Best Practices",
+        "category": "Education",
+        "date": "2025-07-12",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Olufemi Ulrich",
+    "role": "Delivery Manager",
+    "code": "MV.U2.DQA2.T3",
+    "avatar": "avatars/172.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2024-12-20",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Selin Kowalski",
+    "role": "Senior Software Engineer",
+    "code": "RX.B1.DQA2.T3",
+    "avatar": "avatars/173.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-12-16",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Ophelia Pereira",
+    "role": "Senior Software Engineer",
+    "code": "OQ.B1.DQA1.G2",
+    "avatar": "avatars/174.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lecturer in Web Fundamentals",
+        "category": "Education",
+        "date": "2025-10-13",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "name": "Ravi Almasi",
+    "role": "Marketing Manager",
+    "code": "EJ.U1.D1",
+    "avatar": "avatars/175.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2024-10-19",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "name": "Kenji Volkov",
+    "role": "Software Engineer",
+    "code": "RX.A1.DQA1.T3",
+    "avatar": "avatars/176.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-11-19",
+        "points": 10
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Emiliya Olsen",
+    "role": "Lead QA Engineer",
+    "code": "NA.U1.DQA1.G1",
+    "avatar": "avatars/177.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "State Management Patterns",
+        "category": "Public Speaking",
+        "date": "2025-07-29",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Zara Ito",
+    "role": "QA Engineer",
+    "code": "LP.B1.D2.RepPartn",
+    "avatar": "avatars/178.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-12-31",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "name": "Olufemi Faraj",
+    "role": "Software Engineer",
+    "code": "OQ.B2.D2.T1",
+    "avatar": "avatars/179.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-12-10",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Priya Park",
+    "role": "Delivery Manager",
+    "code": "NA.U1.D3.T1",
+    "avatar": "avatars/180.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-06-09",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Tariq Xenakis",
+    "role": "Senior Software Engineer",
+    "code": "MV.U2",
+    "avatar": "avatars/181.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-05-13",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Roxana Stoyanov",
+    "role": "Software Engineer",
+    "code": "EJ.A2.Growth.T3",
+    "avatar": "avatars/182.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2024-05-11",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "name": "Ines Quintero",
+    "role": "Staff Software Engineer",
+    "code": "ZK.B2.Growth",
+    "avatar": "avatars/183.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Backend Track",
+        "category": "Education",
+        "date": "2025-02-19",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Ophelia Adeyemi",
+    "role": "Software Engineer",
+    "code": "RX.A2.DQA2",
+    "avatar": "avatars/184.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-12-02",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Theo Volkov",
+    "role": "Designer",
+    "code": "QH.B2.MainOps.T3",
+    "avatar": "avatars/185.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Spring Semester",
+        "category": "Education",
+        "date": "2024-11-20",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Hideo Marchetti",
+    "role": "Designer",
+    "code": "OQ.U2.DQA2.T2",
+    "avatar": "avatars/186.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Spring Semester",
+        "category": "Education",
+        "date": "2025-06-04",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Dmitri Tashkentov",
+    "role": "Project Manager",
+    "code": "OQ.U2.D1.T1",
+    "avatar": "avatars/187.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-02-12",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "name": "Ezekiel Olsen",
+    "role": "Software Engineer",
+    "code": "QH.A2.MainOps.RepPartn",
+    "avatar": "avatars/188.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "AI Tools Roundup",
+        "category": "Public Speaking",
+        "date": "2025-09-21",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Priya Ulrich",
+    "role": "Senior Software Engineer",
+    "code": "QH.U2.DQA1.G3",
+    "avatar": "avatars/189.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2024-08-19",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Ophelia Okafor",
+    "role": "Group Manager",
+    "code": "RX.A1.MainOps.T1",
+    "avatar": "avatars/190.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2024-12-20",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Esme Voronov",
+    "role": "Senior Software Engineer",
+    "code": "RX.U1.Growth",
+    "avatar": "avatars/191.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Training: Code Review Culture",
+        "category": "Education",
+        "date": "2025-07-24",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Dmitri Sato",
+    "role": "Director",
+    "code": "RX.U2.DQA1.T1",
+    "avatar": "avatars/192.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2024-08-31",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Sven Rahimov",
+    "role": "Software Engineer",
+    "code": "EJ.A2.DQA2.T3",
+    "avatar": "avatars/193.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-11-06",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Naledi Adeyemi",
+    "role": "Project Manager",
+    "code": "EJ.A1.D2.SEO",
+    "avatar": "avatars/194.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2024-09-04",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Hideo Kapur",
+    "role": "QA Engineer",
+    "code": "OQ.B1.Growth.T2",
+    "avatar": "avatars/195.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2025-02-14",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Beatriz Voronov",
+    "role": "Data Engineer",
+    "code": "NA.A2.D2.T2",
+    "avatar": "avatars/196.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2024-05-02",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Yuki Ulrich",
+    "role": "QA Engineer",
+    "code": "RX.U2.D3.T3",
+    "avatar": "avatars/197.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-12-04",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Yuki Eriksen",
+    "role": "Principal Software Engineer",
+    "code": "OQ.B2.D1.RepPartn",
+    "avatar": "avatars/198.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Mentoring of Aaliyah Jensen",
+        "category": "Education",
+        "date": "2025-02-09",
+        "points": 8
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Naledi Olsen",
+    "role": "Delivery Manager",
+    "code": "EJ.B1.DQA2",
+    "avatar": "avatars/199.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-08-27",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "name": "Lukas Kovac",
+    "role": "Junior Software Engineer",
+    "code": "OQ.U2.MainOps.RepPartn",
+    "avatar": "avatars/200.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "TypeScript Migration Lessons",
+        "category": "Public Speaking",
+        "date": "2024-01-10",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Zara Almasi",
+    "role": "Senior Software Engineer",
+    "code": "RX.B2.Growth.RepPartn",
+    "avatar": "avatars/201.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-12-01",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Aaliyah Lindberg",
+    "role": "Software Engineer",
+    "code": "MV.A1",
+    "avatar": "avatars/202.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Academic Practice Curator",
+        "category": "University Partnership",
+        "date": "2025-04-10",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Marcelo Voronov",
+    "role": "Delivery Manager",
+    "code": "LP.A1.DQA2.T2",
+    "avatar": "avatars/203.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2024-05-04",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Aisha Quintero",
+    "role": "Senior QA Engineer",
+    "code": "ZK.A2.D1.RepPartn",
+    "avatar": "avatars/204.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2024-03-13",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Aaliyah Almasi",
+    "role": "Junior Software Engineer",
+    "code": "QH.B1.Growth",
+    "avatar": "avatars/205.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Microservices in Practice",
+        "category": "Public Speaking",
+        "date": "2025-04-26",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Sven Kapur",
+    "role": "Senior Software Engineer",
+    "code": "EJ.U2.D1.T2",
+    "avatar": "avatars/206.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at North Ridge University",
+        "category": "University Partnership",
+        "date": "2025-07-31",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Mira Larsen",
+    "role": "Software Engineer",
+    "code": "OQ.A1.D2.T2",
+    "avatar": "avatars/207.jpg",
+    "activities": [
+      {
+        "prefix": "LAB",
+        "title": "Lab Curator: Autumn Semester",
+        "category": "Education",
+        "date": "2025-10-28",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Yelena Voronov",
+    "role": "Site Reliability Engineer",
+    "code": "NA.U1.D1.SEO",
+    "avatar": "avatars/208.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2025-12-18",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Kenji Petrov",
+    "role": "Delivery Manager",
+    "code": "ZK.U1.D3.RepPartn",
+    "avatar": "avatars/209.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-06-17",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Ophelia Voronov",
+    "role": "Senior Software Engineer",
+    "code": "RX.A2.DQA1",
+    "avatar": "avatars/210.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2024-09-26",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Olufemi Ito",
+    "role": "Senior Software Engineer",
+    "code": "QH.U1.MainOps.G1",
+    "avatar": "avatars/211.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2025-05-08",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Kostas Holm",
+    "role": "Lead Software Engineer",
+    "code": "RX.U2.DQA2.G2",
+    "avatar": "avatars/212.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Internal Demo Day",
+        "category": "Education",
+        "date": "2024-06-15",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "name": "Ines Halvorsen",
+    "role": "Senior Software Engineer",
+    "code": "NA.A1",
+    "avatar": "avatars/213.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2025-09-03",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "name": "Olufemi Wakim",
+    "role": "Staff Software Engineer",
+    "code": "NA.B2.D2.G2",
+    "avatar": "avatars/214.jpg",
+    "activities": [
+      {
+        "prefix": "REG",
+        "title": "Bug Triage Practice",
+        "category": "Education",
+        "date": "2025-05-16",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Aisha Tashkentov",
+    "role": "Software Engineer",
+    "code": "EJ.B2.D1",
+    "avatar": "avatars/215.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Capstone Project Mentor",
+        "category": "University Partnership",
+        "date": "2025-01-05",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Yara Tanaka",
+    "role": "Delivery Manager",
+    "code": "MV.B1.MainOps",
+    "avatar": "avatars/216.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-09-22",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Vasiliki Chowdhury",
+    "role": "Software Engineer",
+    "code": "MV.B2.D1.G3",
+    "avatar": "avatars/217.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "API Design Workshop",
+        "category": "Public Speaking",
+        "date": "2024-11-16",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Joaquin Bianchi",
+    "role": "Delivery Manager",
+    "code": "NA.A2.D2",
+    "avatar": "avatars/218.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Security in Web Apps",
+        "category": "Public Speaking",
+        "date": "2024-02-18",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 219,
+    "name": "Anders Ito",
+    "role": "ML Engineer",
+    "code": "RX.U1",
+    "avatar": "avatars/219.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Testing Patterns Deep Dive",
+        "category": "Public Speaking",
+        "date": "2025-09-21",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 220,
+    "name": "Esme Lindberg",
+    "role": "Software Engineer",
+    "code": "NA.U2.DQA2.T3",
+    "avatar": "avatars/220.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2025-08-15",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 221,
+    "name": "Aaliyah Adeyemi",
+    "role": "Marketing Manager",
+    "code": "NA.B1",
+    "avatar": "avatars/221.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Observability 101",
+        "category": "Public Speaking",
+        "date": "2025-05-04",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 222,
+    "name": "Cyrus Iversen",
+    "role": "Designer",
+    "code": "LP.B2.MainOps",
+    "avatar": "avatars/222.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Performance Tuning Clinic",
+        "category": "Public Speaking",
+        "date": "2025-03-09",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 223,
+    "name": "Cyrus Faraj",
+    "role": "Lead Software Engineer",
+    "code": "MV.A2.Growth",
+    "avatar": "avatars/223.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Lake Park Institute",
+        "category": "University Partnership",
+        "date": "2025-11-10",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 224,
+    "name": "Lena Lindberg",
+    "role": "Senior Software Engineer",
+    "code": "RX.B2.D1.G1",
+    "avatar": "avatars/224.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Refactoring Legacy Code",
+        "category": "Public Speaking",
+        "date": "2025-12-05",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 225,
+    "name": "Mira Kapur",
+    "role": "Designer",
+    "code": "RX.U2.D2.T1",
+    "avatar": "avatars/225.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Frontend Frameworks Showdown",
+        "category": "Public Speaking",
+        "date": "2025-12-24",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 226,
+    "name": "Marcin Chowdhury",
+    "role": "Lead Software Engineer",
+    "code": "LP.U1.MainOps.T1",
+    "avatar": "avatars/226.jpg",
+    "activities": [
+      {
+        "prefix": "UNI",
+        "title": "Lecture for students at Greenwood Polytechnic",
+        "category": "University Partnership",
+        "date": "2025-05-14",
+        "points": 6
+      }
+    ]
+  },
+  {
+    "id": 227,
+    "name": "Kostas Lindberg",
+    "role": "Software Engineer",
+    "code": "MV.U1.DQA2.G3",
+    "avatar": "avatars/227.jpg",
+    "activities": [
+      {
+        "prefix": "EDU",
+        "title": "Containers Without Pain",
+        "category": "Public Speaking",
+        "date": "2025-05-17",
+        "points": 6
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Challenge context files (internal — do not push to public repo)
+rules.txt
+task-1.txt
+
+# Internal authoring artifacts (specs / plans reference real corporate names)
+docs/

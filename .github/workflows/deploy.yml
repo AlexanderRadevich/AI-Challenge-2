@@ -1,0 +1,57 @@
+name: Deploy task-1 to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'task-1/**'
+      - '.github/workflows/deploy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Stage site
+        run: |
+          mkdir -p _site/task-1
+          cp -r task-1/* _site/task-1/
+          # Drop dev-only files and placeholders from the deployed artifact.
+          rm -rf _site/task-1/scripts _site/task-1/tests
+          rm -f  _site/task-1/avatars/.gitkeep
+          # Optional root index that redirects to /task-1/.
+          cat > _site/index.html <<'EOF'
+          <!DOCTYPE html>
+          <meta charset="utf-8" />
+          <title>AI Challenge 2.0 — Group 1</title>
+          <ul style="font-family:Segoe UI,system-ui,sans-serif;max-width:600px;margin:40px auto;font-size:18px;">
+            <li><a href="./task-1/">Task 1 — Company Leader Board 2025</a></li>
+          </ul>
+          EOF
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Leader Board 2025</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="#" class="breadcrumb__link">Home</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <a href="#" class="breadcrumb__link">EDU</a>
+      <span class="breadcrumb__sep" aria-hidden="true">/</span>
+      <span class="breadcrumb__current">Company Leader Board 2025</span>
+    </nav>
+
+    <h1 class="page-title">Company Leader Board 2025</h1>
+
+    <section class="card" aria-labelledby="leaderboard-heading">
+      <header class="card__header">
+        <h2 id="leaderboard-heading" class="card__title">Leaderboard</h2>
+        <p class="card__subtitle">Top performers based on contributions and activity</p>
+      </header>
+
+      <div class="filters" role="group" aria-label="Filters">
+        <label class="filters__field">
+          <span class="visually-hidden">Year</span>
+          <select id="filter-year" class="filters__select">
+            <option value="all">All Years</option>
+            <option value="2025">2025</option>
+            <option value="2024">2024</option>
+          </select>
+        </label>
+
+        <label class="filters__field">
+          <span class="visually-hidden">Quarter</span>
+          <select id="filter-quarter" class="filters__select">
+            <option value="all">All Quarters</option>
+            <option value="Q1">Q1</option>
+            <option value="Q2">Q2</option>
+            <option value="Q3">Q3</option>
+            <option value="Q4">Q4</option>
+          </select>
+        </label>
+
+        <label class="filters__field">
+          <span class="visually-hidden">Category</span>
+          <select id="filter-category" class="filters__select">
+            <option value="all">All Categories</option>
+            <option value="Public Speaking">Public Speaking</option>
+            <option value="Education">Education</option>
+            <option value="University Partnership">University Partnership</option>
+          </select>
+        </label>
+
+        <label class="filters__field filters__field--search">
+          <span class="visually-hidden">Search employee</span>
+          <span class="filters__search-icon" aria-hidden="true">
+            <svg viewBox="0 0 16 16" width="14" height="14"><path fill="currentColor" d="M11 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0Zm-.7 4.4a6 6 0 1 1 1.1-1.1l3.6 3.6a.8.8 0 1 1-1.1 1.1l-3.6-3.6Z"/></svg>
+          </span>
+          <input id="filter-search" class="filters__input" type="search" placeholder="Search employee…" autocomplete="off" />
+        </label>
+      </div>
+
+      <div id="podium" class="podium" aria-label="Top 3 podium"></div>
+
+      <div id="rows" class="rows" aria-label="Full ranked list"></div>
+
+      <p id="empty" class="empty hidden" role="status">No results.</p>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

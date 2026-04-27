@@ -1,0 +1,14 @@
+{
+  "name": "ai-challenge-2",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"task-1/tests/**/*.mjs\"",
+    "generate-data": "node task-1/scripts/generate-data.mjs",
+    "fetch-avatars": "node task-1/scripts/fetch-avatars.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.0"
+  }
+}

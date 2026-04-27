@@ -181,7 +181,8 @@ if (typeof document !== 'undefined') {
     query: '',
   };
 
-  const expanded = new Set();
+  // Single-open accordion: only one row may be expanded at a time.
+  let expandedId = null;
 
   let people = [];
   let dom = null;
@@ -204,7 +205,7 @@ if (typeof document !== 'undefined') {
       dom.rows.innerHTML = '';
       dom.empty.classList.remove('hidden');
     } else {
-      dom.rows.innerHTML = visible.map(p => renderRow(p, expanded.has(p.id))).join('');
+      dom.rows.innerHTML = visible.map(p => renderRow(p, expandedId === p.id)).join('');
       dom.empty.classList.add('hidden');
     }
   }
@@ -245,14 +246,23 @@ if (typeof document !== 'undefined') {
       const btn = ev.target.closest('[data-toggle]');
       if (!btn) return;
       const id = Number(btn.dataset.toggle);
-      const article = btn.closest('.row');
-      if (expanded.has(id)) {
-        expanded.delete(id);
-        article.classList.remove('is-open');
-        btn.setAttribute('aria-expanded', 'false');
-      } else {
-        expanded.add(id);
-        article.classList.add('is-open');
+      const willOpen = expandedId !== id;
+
+      // Close any currently-open row first.
+      if (expandedId !== null) {
+        const oldRow = dom.rows.querySelector(`.row.is-open`);
+        if (oldRow) {
+          oldRow.classList.remove('is-open');
+          const oldBtn = oldRow.querySelector('[data-toggle]');
+          if (oldBtn) oldBtn.setAttribute('aria-expanded', 'false');
+        }
+        expandedId = null;
+      }
+
+      // Open the clicked row, unless the user clicked the row that was already open.
+      if (willOpen) {
+        expandedId = id;
+        btn.closest('.row').classList.add('is-open');
         btn.setAttribute('aria-expanded', 'true');
       }
     });

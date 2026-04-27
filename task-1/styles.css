@@ -301,3 +301,165 @@ body {
   font-size: 12px;
 }
 .points { color: var(--brand-blue); font-weight: 700; }
+
+/* ==== Responsive: tablet / fold view (~720-900px) ==== */
+@media (max-width: 900px) {
+  .page { padding: 16px 20px 24px; }
+  .page-title { font-size: 28px; margin: 12px 0 20px; }
+  .card { padding: 24px 20px 24px; }
+
+  /* Filter bar wraps; search input takes full width on a second row */
+  .filters { flex-wrap: wrap; }
+  #filter-year,
+  #filter-quarter,
+  #filter-category {
+    width: auto;
+    flex: 1 1 calc(33.333% - 8px);
+    min-width: 100px;
+  }
+  .filters__field--search { flex-basis: 100%; }
+
+  /* Podium scales down, same 3-col layout */
+  .podium { gap: 12px; margin-bottom: 28px; }
+  .podium__col--first .podium__avatar {
+    width: 90px; height: 90px;
+    border-width: 4px;
+  }
+  .podium__col--second .podium__avatar,
+  .podium__col--third  .podium__avatar { width: 60px; height: 60px; }
+  .podium__col--first .podium__block { height: 140px; }
+  .podium__col--second .podium__block,
+  .podium__col--third  .podium__block { height: 100px; }
+  .podium__block-num { font-size: 70px; letter-spacing: -1px; }
+  .podium__name { font-size: 14px; }
+  .podium__meta { font-size: 12px; }
+  .podium__pill { font-size: 13px; padding: 4px 10px; }
+
+  /* Row cards: tighter, smaller, same horizontal grid */
+  .row { padding: 12px 16px; }
+  .row__main {
+    grid-template-columns: 36px 40px 1fr auto auto auto;
+    gap: 10px;
+  }
+  .row__rank { font-size: 16px; }
+  .row__avatar { width: 40px; height: 40px; }
+  .row__name { font-size: 14px; }
+  .row__meta { font-size: 12px; }
+  .row__cats { gap: 14px; }
+  .row__cat svg { width: 18px; height: 18px; }
+  .row__total-label { font-size: 9px; }
+  .row__total-value { font-size: 18px; }
+  .row__chevron { width: 28px; height: 28px; }
+
+  /* Expanded panel inside a row */
+  .activities th,
+  .activities td { padding: 8px 10px; font-size: 12px; }
+}
+
+/* ==== Responsive: phone view (~414-540px) ==== */
+/* Restructured row card to match original mobile layout:
+   two-zone (rank+avatar+name on top, divider, cats+chevron on bottom);
+   TOTAL hidden in collapsed view (score revealed by expanding). */
+@media (max-width: 540px) {
+  .page { padding: 12px; }
+  .page-title { font-size: 22px; margin: 8px 0 16px; }
+  .card { padding: 16px 12px 16px; }
+
+  /* Filter bar: each field full-width on its own row */
+  .filters { padding: 8px; gap: 8px; }
+  .filters__field { flex-basis: 100%; }
+  #filter-year,
+  #filter-quarter,
+  #filter-category { width: 100%; }
+
+  /* Podium: very small avatars, short blocks */
+  .podium { gap: 8px; margin-bottom: 20px; }
+  .podium__col--first .podium__avatar {
+    width: 70px; height: 70px;
+    border-width: 3px;
+    padding: 1px;
+  }
+  .podium__col--second .podium__avatar,
+  .podium__col--third  .podium__avatar { width: 48px; height: 48px; }
+  .podium__badge {
+    width: 22px; height: 22px;
+    font-size: 11px;
+    right: -2px; bottom: -2px;
+  }
+  .podium__col--first .podium__block { height: 100px; }
+  .podium__col--second .podium__block,
+  .podium__col--third  .podium__block { height: 70px; }
+  .podium__block-num { font-size: 50px; letter-spacing: -1px; }
+  .podium__name { font-size: 12px; margin: 2px 0 0; line-height: 1.2; }
+  .podium__meta { font-size: 10px; line-height: 1.2; margin-bottom: 8px; }
+  .podium__pill { font-size: 12px; padding: 3px 8px; margin-bottom: 8px; }
+
+  /* Row card: two-zone layout */
+  .row { padding: 16px; }
+  .row__main {
+    grid-template-columns: auto auto minmax(0, 1fr) auto;
+    grid-template-areas:
+      "rank avatar text    text"
+      "div  div    div     div"
+      "cats cats   cats    chevron";
+    column-gap: 14px;
+    row-gap: 0;
+    align-items: center;
+  }
+  .row__main::after {
+    content: '';
+    grid-area: div;
+    border-top: 1px solid var(--bd-row);
+    margin: 14px 0;
+    height: 0;
+    width: 100%;
+  }
+  .row__rank {
+    grid-area: rank;
+    font-size: 24px;
+    align-self: center;
+  }
+  .row__avatar {
+    grid-area: avatar;
+    width: 56px; height: 56px;
+  }
+  .row__text {
+    grid-area: text;
+    gap: 4px;
+    min-width: 0;
+  }
+  .row__name {
+    font-size: 18px;
+    line-height: 1.25;
+    word-break: break-word;
+  }
+  .row__meta {
+    font-size: 14px;
+    line-height: 1.3;
+    color: var(--tx-meta);
+  }
+
+  .row__cats {
+    grid-area: cats;
+    gap: 28px;
+  }
+  .row__cat svg { width: 24px; height: 24px; }
+  .row__cat-count { font-size: 14px; margin-top: 4px; }
+
+  /* TOTAL hidden in collapsed mobile view; visible after expanding via the chevron */
+  .row__total { display: none; }
+
+  .row__chevron {
+    grid-area: chevron;
+    width: 40px; height: 40px;
+    justify-self: end;
+    align-self: center;
+  }
+  .row__chevron svg { width: 16px; height: 16px; }
+
+  /* Expanded panel: tighter table */
+  .row__expanded { padding: 16px 0 4px; }
+  .activities th,
+  .activities td { padding: 8px 6px; font-size: 12px; }
+  .chip { font-size: 11px; padding: 2px 6px; }
+}
